@@ -333,6 +333,7 @@ h3 { font-size: 18px; font-weight: 600; letter-spacing: -.01em; line-height: 1.3
 }
 .formacao svg { width: 26px; height: 26px; flex-shrink: 0; fill: none; stroke: var(--azul-claro); stroke-width: 1.7; stroke-linejoin: round; }
 .formacao strong { color: #fff; }
+.formacao + .formacao { margin-top: 10px !important; }
 
 /* Projetos */
 .projetos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
